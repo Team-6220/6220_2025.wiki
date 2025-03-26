@@ -4,10 +4,10 @@ The Git workflow for the 6220_2025 software uses 3 types of branches: "main", "D
 ## Branch Descriptions
 
 ### "main" branch
-The "main" branch is meant to contain competition ready software.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "main" branch is updated by **system testing** the "Development" branch, then merging it to "main" if all tests pass.  
+The "main" branch is meant to contain competition ready software.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "main" branch is updated by **system testing** the "Development" branch on Nessie, then merging it to "main" if all tests pass.  
 
 ### "Development" branch
-The "Development" branch is meant to contain working, **unit tested** code.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "Development" branch is updated by **unit testing** an Issue specific branch, then merging it to "Development" if all tests pass.
+The "Development" branch is meant to contain working, **unit tested** code.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "Development" branch is updated by **unit testing** an Issue specific branch on Nessie, then merging it to "Development" if all tests pass.
 
 ### Issue specific branches
 Issue specific branches are used to develop and test code changes.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "Development" branch, the code must be cleaned up and unit tested.
@@ -25,16 +25,16 @@ The 6220 software uses the following procedure for checking changes into the "De
 2. Create an Issue specific branch.
    * Open your Issue and click on the "create an issue" link on right hand panel.
    * In the pop-up window under "Branch Source", select "Development_Branch". 
-3. Do work on your Issue specific branch until ready to check in.
-4. If the "Development" branch has changed while you were working, then merge the Development branch into your Issue specific branch.
+3. Do work on your Issue specific branch until you're ready to merge your changes.
+4. If the "Development" branch has changed while you were working, then merge the Development branch into your Issue specific branch first.
    * Resolve merge conflicts, if any.
-5. Unit test your changes.
+5. Unit test your changes on Nessie.
 6. Check-in and stage your changes (make sure to only stage changes related to your Issue).
-7. Do a pull request to merge changes into the "Development" branch
+7. Do a pull request to merge your changes into the "Development" branch
 
 ### Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "main" branch:
-1. Perform **system test** on "Development" branch.
-2. If all tests pass, Do a pull request to merge "Development" branch into "main" branch.
+1. Perform **system test** with "Development" branch with Nessie.
+2. If all tests pass, do a pull request to merge the "Development" branch into the "main" branch.
 
 
