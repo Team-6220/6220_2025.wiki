@@ -21,7 +21,7 @@ All code changes are initiated by creating an Issue.  The issue is used to creat
 The 6220 software uses the following procedure for checking changes into the "Development" branch:
 1. Create an Issue describing what you're working on.
    * Got to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
-   * Fill out title can description.  May include links, background information, conversations, thoughts, etc.
+   * Fill out title and description.  May include links, background information, conversations, thoughts, etc.
 2. Create an Issue specific branch.
    * Open the Issue and click on the "create an issue" link on right hand panel.
    * In the pop-up windw under "Branch Source", select off of the "Development_Branch". 
