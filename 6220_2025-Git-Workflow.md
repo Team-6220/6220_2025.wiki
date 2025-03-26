@@ -20,20 +20,21 @@ All code changes are initiated by creating an Issue.  The issue is used to creat
 ### Updating the "Development" Branch
 The 6220 software uses the following procedure for checking changes into the "Development" branch:
 1. Create an Issue describing what you're working on.
-   * May include links, background information, conversations, thoughts, etc.
+   * Got to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
+   * Fill out title can description.  May include links, background information, conversations, thoughts, etc.
 2. Create an Issue specific branch.
    * Open the Issue and click on the "create an issue" link on right hand panel.
    * In the pop-up windw under "Branch Source", select off of the "Development_Branch". 
-3. Do work on your Issue specific branch until ready to check in
+3. Do work on your Issue specific branch until ready to check in.
 4. If the "Development" branch has changed while you were working, then merge the Development branch into your Issue specific branch.
    * Resolve merge conflicts, if any.
-5. Unit test changes
-6. Stage your changes (make sure to only stage changes related to your Issue).
+5. Unit test your changes.
+6. Check-in and stage your changes (make sure to only stage changes related to your Issue).
 7. Do a pull request to merge changes into the "Development" branch
 
 ### Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "main" branch:
 1. Perform **system test** on "Development" branch.
-2. If all tests pass, merge "Development" branch into "main".
+2. If all tests pass, Do a pull request to merge "Development" branch into "main" branch.
 
 
