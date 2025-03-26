@@ -24,7 +24,7 @@ The 6220 software uses the following procedure for checking changes into the "De
    * Fill out title and description.  May include links, pictures, background information, conversations, thoughts, etc.
 2. Create an Issue specific branch.
    * Open your Issue and click on the "create an issue" link on right hand panel.
-   * In the pop-up windw under "Branch Source", select off of the "Development_Branch". 
+   * In the pop-up window under "Branch Source", select "Development_Branch". 
 3. Do work on your Issue specific branch until ready to check in.
 4. If the "Development" branch has changed while you were working, then merge the Development branch into your Issue specific branch.
    * Resolve merge conflicts, if any.
