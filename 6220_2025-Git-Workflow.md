@@ -25,7 +25,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 2. Create an **Issue specific branch**.
    * Open your Issue and click on the "create an issue" link on right hand panel.
    * In the pop-up window under "Branch Source", select "Development_Branch".
-   * Click on "Create Branch" button
+   * Click on "Create branch" button
    * Note: Pull requests from this branch will automatically be linked to this Issue
 3. Do work on your **Issue specific branch** until you're ready to merge your changes.
 4. If the "**Development**" branch has changed while you were working, then merge the "**Development**" branch into your **Issue specific branch** first.
