@@ -1,4 +1,4 @@
-# Overview
+## Overview
 The Git workflow for the 6220_2025 software uses 3 types of branches: "**main**", "**Development**", and **Issue specific branches**.  All code changes are tracked by using the GitHub "Issues".  Descriptions of the different branches, use of Issues, and development process are presented below.
 
 ## Branch Descriptions
