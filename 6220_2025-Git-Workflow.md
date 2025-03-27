@@ -10,7 +10,7 @@ The "main" branch is meant to contain competition ready software.  The code shou
 The "Development" branch is meant to contain working, **unit tested** code.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "Development" branch is updated by **unit testing** an Issue specific branch on Nessie, then merging it to "Development" if all tests pass.
 
 ### Issue specific branches
-Issue specific branches are used to develop and test code changes.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "Development" branch, the code must be cleaned up and unit tested.
+Issue specific branches are used to develop and test code changes.  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "Development" branch, the code must be cleaned up and unit tested.
 
 ## Code Change Workflow
 All code changes are initiated by creating an Issue.  The issue is used to create Issue specific branches, where code changes can be developed and tested.  The code changes are then propagated to the "Development" and "main" branches.  An overview of process is shown below.
