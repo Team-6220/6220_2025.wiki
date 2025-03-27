@@ -1,23 +1,23 @@
-## Overview
+# Overview
 The Git workflow for the 6220_2025 software uses 3 types of branches: "**main**", "**Development**", and **Issue specific branches**.  All code changes are tracked by using the GitHub "Issues".  Descriptions of the different branches, use of Issues, and development process are presented below.
 
-## Branch Descriptions
+# Branch Descriptions
 
-### "main" branch
+## "main" branch
 The "**main**" branch is meant to contain competition ready software.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "**main**" branch is updated by **system testing** the "**Development**" branch on Nessie, then merging it to "**main**" if all tests pass.  
 
-### "Development" branch
+## "Development" branch
 The "**Development**" branch is meant to contain working, **unit tested** code.  The code should be cleaned up, free of any test code, commented properly, and follow the Google Java coding style.  The "**Development**" branch is updated by **unit testing** an **Issue specific branch** on Nessie, then merging it to "**Development**" if all tests pass.
 
-### Issue specific branches
+## Issue specific branches
 **Issue specific branches** are used to develop and test code changes.  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**Development**" branch, the code must be cleaned up and unit tested.
 
-## Code Change Workflow
+# Code Change Workflow
 All code changes are initiated by creating an Issue.  The issue is used to create **Issue specific branches**, where code changes can be developed and tested.  The code changes are then propagated to the "**Development**" and "**main**" branches.  An overview of process is shown below.
 
 ![RoboticsGitFlow](https://github.com/user-attachments/assets/6234e25e-a2cb-48db-8dc5-03d523740c36)
 
-### Updating the "Development" Branch
+## Updating the "Development" Branch
 The 6220 software uses the following procedure for checking changes into the "**Development**" branch:
 1. Create an Issue describing what you're working on.
    * Go to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
@@ -36,12 +36,12 @@ The 6220 software uses the following procedure for checking changes into the "**
 
 **Note**: You can do multiple pull requests from a single **Issue specific branch**. Breaking your changes into a series of smaller, logically modular commits can make it easier to manage the changes.
 
-### Updating the "main" Branch
+## Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
 1. Perform **system test** with "**Development**" branch on Nessie.
 2. If all tests pass, do a pull request to merge the "**Development**" branch into the "**main**" branch.
 
-## Best Practices for Making a Commit to be Merged
+# Best Practices for Making a Commit to be Merged
 1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune PID filter", not "Get robot working").
 2. **Stage intentionally** – Selectively stage files to control what’s included.
 3. **Test before committing** – Ensure your changes work and don’t break existing code.
