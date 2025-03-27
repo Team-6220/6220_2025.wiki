@@ -37,4 +37,10 @@ The 6220 software uses the following procedure for checking changes into the "ma
 1. Perform **system test** with "Development" branch with Nessie.
 2. If all tests pass, do a pull request to merge the "Development" branch into the "main" branch.
 
-
+## Best Practices for Making a Commit to be Merged
+1. **Make small, focused commits** – Each commit should do one thing (e.g., fix a bug, add a feature).
+2. **Stage intentionally** – Selectively stage files to control what’s included.
+3. **Test before committing** – Ensure your changes work and don’t break existing code.
+4. **Write clear, concise commit messages** – Use imperative mood (e.g., "Fix login bug", "Add input validation").
+5. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
+6. **Reference Issues** - Link commits to Issues (e.g., "Tune elevator filter (#42)")
