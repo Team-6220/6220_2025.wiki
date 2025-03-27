@@ -20,23 +20,25 @@ All code changes are initiated by creating an Issue.  The issue is used to creat
 ### Updating the "Development" Branch
 The 6220 software uses the following procedure for checking changes into the "**Development**" branch:
 1. Create an Issue describing what you're working on.
-   * Got to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
+   * Go to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
    * Fill out title and description.  May include links, pictures, background information, conversations, thoughts, etc.
 2. Create an **Issue specific branch**.
    * Open your Issue and click on the "create an issue" link on right hand panel.
    * In the pop-up window under "Branch Source", select "Development_Branch".
-   * Click on "Create branch" button
-   * Note: Pull requests from this branch will automatically be linked to this Issue
+   * Click on "Create branch" button.
+   * Note: Pull requests from this branch will automatically be linked to this Issue.
 3. Do work on your **Issue specific branch** until you're ready to merge your changes.
 4. If the "**Development**" branch has changed while you were working, then merge the "**Development**" branch into your **Issue specific branch** first.
    * Resolve merge conflicts, if any.
 5. Unit test your changes on Nessie.
 6. Check-in and stage your changes (make sure to only stage changes related to your Issue).
-7. Do a pull request to merge your changes into the "**Development**" branch
+7. Do a pull request to merge your changes into the "**Development**" branch.
+
+**Note**: You can do multiple pull requests from a single **Issue specific branch**. Breaking your changes into a series of smaller, logically modular commits can make it easier to manage the changes.
 
 ### Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
-1. Perform **system test** with "**Development**" branch with Nessie.
+1. Perform **system test** with "**Development**" branch on Nessie.
 2. If all tests pass, do a pull request to merge the "**Development**" branch into the "**main**" branch.
 
 ## Best Practices for Making a Commit to be Merged
