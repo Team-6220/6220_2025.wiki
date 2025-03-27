@@ -22,7 +22,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 1. Create an Issue describing what you're working on.
    * Go to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
    * Fill out title and description.  May include links, pictures, background information, conversations, thoughts, etc.
-2. Create an **Issue specific branch**.
+2. Create an **Issue specific branch** ([example video link](https://youtube.com/shorts/FJet4ySW_Ek?si=CZyV-cxZNE7YHOsq)).
    * Open your Issue and click on the "create an issue" link on right hand panel.
    * In the pop-up window under "Branch Source", select "Development_Branch".
    * Click on "Create branch" button.
@@ -41,7 +41,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 1. Perform **system test** with "**Development**" branch on Nessie.
 2. If all tests pass, do a pull request to merge the "**Development**" branch into the "**main**" branch.
 
-# Best Practices for Making a Commit to be Merged
+# Best Practices for Preparing a Commit for a Pull Request
 1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune PID filter", not "Get robot working").
 2. **Stage intentionally** – Selectively stage files to control what’s included.
 3. **Test before committing** – Ensure your changes work and don’t break existing code.
