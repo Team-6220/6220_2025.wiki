@@ -42,7 +42,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 2. If all tests pass, do a pull request to merge the "**Development**" branch into the "**main**" branch.
 
 # Best Practices for Preparing a Commit for a Pull Request
-1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune PID filter", not "Get robot working").
+1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune Elevator PID filter", not "Get robot working").
 2. **Stage intentionally** – Selectively stage files to control what’s included.
 3. **Test before committing** – Ensure your changes work and don’t break existing code.
 4. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
