@@ -13,7 +13,7 @@ Test robot equipped with the following subsystems:
 * Autonomous driving
 
 # roboRIO
-Standalone roboRIO, typically not equipped with any subsystems. Able to attach LEDs, sensors, and cameras it.
+Standalone roboRIO, typically not equipped with any subsystems. Able to attach LEDs, sensors, and cameras to it.
 
 **Testing Capability**
 * LEDs
