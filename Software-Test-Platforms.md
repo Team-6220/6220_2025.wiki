@@ -20,8 +20,8 @@ Standalone roboRIO, typically not equipped with any subsystems. Able to attach L
 * Sensors
 * Vision
 
-# WPI Robot Simulator
-Built in robot simulator with GUI support for controlling analog inputs.
+# WPILib Robot Simulator (VS Code)
+Built-in robot simulator with GUI support for controlling analog inputs.
 
 **Testing Capability**
 * Modular testing of software logic, calculations, and functions.
