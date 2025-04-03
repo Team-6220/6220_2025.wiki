@@ -20,7 +20,7 @@ These are the subsystems that can be called in our code.
 * **stop()** - stops elevator
 * **resetEncoder()** - resets encoder
 * **elevatorAtGoal()** - returns true if at goal
-## FrontIntakesubsystem
+## FrontIntakeSubsystem
 * **setGoal(double goal)** - sets the goal value of FrontIntake
 * **getGoal()** - returns a double goal value
 * **driveToGoal()** - turns the motors using PID and FeedForward to reach the goal
