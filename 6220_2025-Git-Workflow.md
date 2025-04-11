@@ -37,7 +37,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git fetch origin
      git rebase origin/Development_Branch
 ```
-5. If you have a merge conflict, resolve all of them. Here's a [video tutorial](https://www.youtube.com/watch?v=zOnwgxiC0OA) on how to do it.  Commit the changes that resolved the merge conflict.
+5. If you have a merge conflict, resolve all of them. Here's a [tutorial video](https://www.youtube.com/watch?v=zOnwgxiC0OA) on how to do it.  Commit the changes that resolved the merge conflict.
 ```
      git add <filenames>
      git commit -m "your commit message"
