@@ -15,7 +15,7 @@ The "**Development**" branch is meant to contain working, **unit tested** code. 
 # Code Change Workflow
 All code changes are initiated by creating an Issue.  The issue is used to create **Issue specific branches**, where code changes can be developed and tested.  The code changes are then propagated to the "**Development**" and "**main**" branches.  An overview of process is shown below.
 
-![RoboticsGitFlow](https://github.com/user-attachments/assets/6234e25e-a2cb-48db-8dc5-03d523740c36)
+![RoboticsGitFlow2](https://github.com/user-attachments/assets/54391fd0-500c-43ff-b371-fc77cb98994d)
 
 ## Updating the "Development" Branch
 The 6220 software uses the following procedure for checking changes into the "**Development**" branch:
@@ -27,14 +27,32 @@ The 6220 software uses the following procedure for checking changes into the "**
    * In the pop-up window under "Branch Source", select "Development_Branch".
    * Click on "Create branch" button.
    * Note: Pull requests from this branch will automatically be linked to this Issue.
-3. Do work on your **Issue specific branch** until you're ready to merge your changes.
-4. If the "**Development**" branch has changed while you were working, then merge the "**Development**" branch into your **Issue specific branch** first.
-   * Resolve merge conflicts, if any.
-5. Unit test your changes on Nessie.
-6. Check-in and stage your changes (make sure to only stage changes related to your Issue).
-7. Do a pull request to merge your changes into the "**Development**" branch.
+3. Do work on your **Issue specific branch** until you're ready to commit your changes.  Make sure to only stage changes related to your Issue.
+```
+     git add <filenames>
+     git commit -m "your commit message"
+``` 
+4. If the "**Development**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.
+```
+     git fetch origin
+     git rebase origin/Development_Branch
+```
+5. If you have a merge conflict, resolve all of them. Here's a [video tutorial](https://www.youtube.com/watch?v=zOnwgxiC0OA) on how to do it.  Commit the changes that resolved the merge conflict.
+```
+     git add <filenames>
+     git commit -m "your commit message"
+```
+6. Unit test your changes on Nessie.
+7. Push your changes.
+```
+     git push
+```
+9. Do a pull request to merge your changes into the "**Development**" branch.
+   * Choose: Development_Branch
+   * Request a code review
+   * Choose: Squash & Merge
 
-**Note**: You can do multiple pull requests from a single **Issue specific branch**. Breaking your changes into a series of smaller, logically modular commits can make it easier to manage the changes.
+**Note**: You can do multiple pull requests from a single **Issue specific branch**. Breaking your changes into a series of smaller, logically modular commits can make it easier to manage the changes.  However, do NOT rebase your **Issue specific branch** if you have already merged a commit to the Development branch (this will mess up the history of the Development branch).
 
 ## Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
