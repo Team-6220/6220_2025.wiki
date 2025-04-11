@@ -13,9 +13,9 @@ The "**Development**" branch is meant to contain working, **unit tested** code. 
 **Issue specific branches** are used to develop and test code changes.  Each Issue should have its own corresponding branch.  During development, there are no restrictions on the type or quality of code that can be checked into these branches.  However, in order to merge the changes into the "**Development**" branch, the code must be cleaned up and unit tested.
 
 # Code Change Workflow
-All code changes are initiated by creating an Issue.  The issue is used to create **Issue specific branches**, where code changes can be developed and tested.  The code changes are then propagated to the "**Development**" and "**main**" branches.  An overview of process is shown below.
+All code changes are initiated by creating an Issue.  The issue is used to create **Issue specific branches**, where code changes can be developed and tested.  The code changes are then propagated to the "**Development**" and "**main**" branches.  An overview of the process is shown below.
 
-![RoboticsGitFlow2](https://github.com/user-attachments/assets/54391fd0-500c-43ff-b371-fc77cb98994d)
+![RoboticsGitFlow3](https://github.com/user-attachments/assets/a3178235-bbb0-43c2-ab93-59093a893492)
 
 ## Updating the "Development" Branch
 The 6220 software uses the following procedure for checking changes into the "**Development**" branch:
@@ -52,7 +52,7 @@ The 6220 software uses the following procedure for checking changes into the "**
    * Request a code review
    * Choose: Squash & Merge
 
-**Note**: You can do multiple pull requests from a single **Issue specific branch**. Breaking your changes into a series of smaller, logically modular commits can make it easier to manage the changes.  However, do NOT rebase your **Issue specific branch** if you have already merged a commit to the Development branch (this will mess up the history of the Development branch).
+**Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the Development branch, it will mess up the history of the Development branch.
 
 ## Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
