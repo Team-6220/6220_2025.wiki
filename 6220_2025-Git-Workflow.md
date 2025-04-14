@@ -15,7 +15,7 @@ The "**dev**" branch is meant to contain working, **unit tested** code.  The cod
 # Code Change Workflow
 All code changes are initiated by creating an Issue.  The issue is used to create **Issue specific branches**, where code changes can be developed and tested.  The code changes are then propagated to the "**dev**" and "**main**" branches.  An overview of the process is shown below.
 
-![RoboticsGitFlow4](https://github.com/user-attachments/assets/27dfa3a9-61b1-4141-9980-1b49263fbc94)
+![RoboticsGitFlow_v2_1](https://github.com/user-attachments/assets/f9e430e7-385d-410e-8cac-de0201ffe1fa)
 
 ## Updating the "dev" Branch
 The 6220 software uses the following procedure for checking changes into the "**dev**" branch:
