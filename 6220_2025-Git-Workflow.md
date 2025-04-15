@@ -36,7 +36,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git fetch origin
      git rebase origin/dev
 ```
-5. If you have a merge conflict, resolve all of them. Here's a [tutorial video](https://www.youtube.com/watch?v=zOnwgxiC0OA) on how to do it.  Commit the changes that resolved the merge conflict.
+5. If you have a merge conflict, resolve all of them. Here's a [tutorial video](https://www.youtube.com/watch?v=DloR0BOGNU0) on how to do it.  Commit the changes that resolved the merge conflict.
 ```
      git add <filenames>
      git commit -m "your commit message"
@@ -48,7 +48,10 @@ The 6220 software uses the following procedure for checking changes into the "**
 ```
 9. Do a pull request to merge your changes into the "**dev**" branch.
    * Request a code review
-   * Choose: Squash & Merge
+   * Choose:
+     * "Squash & Merge" to combine all your commits into a single commit (recommended)
+     * "Merge Commits" to merge your commits directly
+     * "Rebase & Merge" to rebase your commits before merging
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
