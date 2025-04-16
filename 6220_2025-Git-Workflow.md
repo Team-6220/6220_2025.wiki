@@ -15,7 +15,7 @@ The "**dev**" branch is meant to contain working, **unit tested** code.  The cod
 # Code Change Workflow
 All code changes are initiated by creating an Issue.  The issue is used to create **Issue specific branches**, where code changes can be developed and tested.  The code changes are then propagated to the "**dev**" and "**main**" branches.  An overview of the process is shown below.
 
-![RoboticsGitFlow_v2_1](https://github.com/user-attachments/assets/aae86d8b-ff8a-43a5-afcb-1fab6e9ed92c)
+![RoboticsGitFlow_v3_1](https://github.com/user-attachments/assets/f995168b-7b6a-4c63-93d6-77d37377a8e4)
 
 ## Updating the "dev" Branch
 The 6220 software uses the following procedure for checking changes into the "**dev**" branch:
@@ -47,10 +47,8 @@ The 6220 software uses the following procedure for checking changes into the "**
      git push
 ```
 9. Do a pull request to merge your changes into the "**dev**" branch.
-   * Request a code review
-   * Choose:
-     * "Squash & Merge" to combine all your commits into a single commit (recommended)
-     * "Rebase & Merge" to merge each individual commit into "**dev**" (rarely used).  Useful if a squash commit would be too large and complex to review.  Each individual commit should be cleaned up and properly commented.
+   * Optional: Add additional code reviewers
+10. Press "Squash & Merge" to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
