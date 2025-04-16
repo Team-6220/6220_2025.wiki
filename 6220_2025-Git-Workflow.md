@@ -65,15 +65,4 @@ The 6220 software uses the following procedure for checking changes into the "**
 2. **Stage intentionally** – Selectively stage files to control what’s included.
 3. **Test before committing** – Ensure your changes work and don’t break existing code.
 4. **Keep history clean** - Avoid committing debug/temporary code.  Consider squashing commits before merging.
-5. **Write clear, concise commit messages** – Use imperative mood (e.g., "Fix login bug", "Add input validation").
-   * **Format**:
-     * First line: Short summary
-     * Blank line
-     * (Optional) Detailed explanation
-   * **Example**:
-~~~
-          Add PID filter to Elevator motor control
-
-          Elevator was functional using just the Feed Forward but the movement was jerky.`
-          Added PID filter to smooth out acceleration and movement.`
-~~~
+5. **Write clear, concise commit messages** – Use imperative mood (e.g., "Add PID filter to Elevator motor control", "Clean up comments in Constants.java").
