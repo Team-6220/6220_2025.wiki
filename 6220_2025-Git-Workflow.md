@@ -48,7 +48,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 ```
 9. Do a pull request to merge your changes into the "**dev**" branch.
    * Optional: Add additional code reviewers
-10. Press "Squash & Merge" to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
+10. Click on `Squash and merge` to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
@@ -56,7 +56,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
 1. Perform **system test** with "**dev**" branch on Nessie.
 2. If all tests pass, do a pull request to merge the "**dev**" branch into the "**main**" branch.
-   * Choose: Merge Commits
+3. Click on `Merge commits` to do the merge.
 
 # Best Practices for Preparing a Commit for a Pull Request
 1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune Elevator PID filter", not "Get robot working").
