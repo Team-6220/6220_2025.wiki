@@ -47,6 +47,8 @@ The 6220 software uses the following procedure for checking changes into the "**
      git push
 ```
 9. Do a pull request to merge your changes into the "**dev**" branch.
+   * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
+   * Select your **Issue related branch** and click on [`Create pull request`].
    * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
