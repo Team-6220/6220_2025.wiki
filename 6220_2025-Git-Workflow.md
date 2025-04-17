@@ -47,13 +47,13 @@ The 6220 software uses the following procedure for checking changes into the "**
      git push
 ```
 9. Do a pull request to merge your changes into the "**dev**" branch.
-   * In the description or comments, write "Fixes #_IssueNum_" to link the pull request to the Issue and automatically close the Issue after the merge.  Example:
+   * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
 ```
-   * Optional: Instead of "Fixes", write "See #123" to link the pull request to the Issue but not close the Issue automatically.
-   * Optional: Add additional code reviewers.
-10. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
+10. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
+    * Optional: Add additional code reviewers.
+11. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
