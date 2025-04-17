@@ -49,7 +49,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 9. Do a pull request to merge your changes into the "**dev**" branch.
    * In the description, write "Fixes #_IssueNum_" to link the pull request to the Issue.  Example:
 ```
-     Fixes #23
+     Fixes #123
 ```
    * Optional: Add additional code reviewers
 10. Click on `Squash and merge` to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
