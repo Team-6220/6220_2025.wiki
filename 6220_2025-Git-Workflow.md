@@ -20,11 +20,11 @@ All code changes are initiated by creating an Issue.  The issue is used to creat
 ## Updating the "dev" Branch
 The 6220 software uses the following procedure for checking changes into the "**dev**" branch:
 1. Create an Issue describing what you're working on.
-   * Go to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on "New issue".
+   * Go to the [Issues](https://github.com/Team-6220/6220_2025/issues) tab and click on [`New issue`].
    * Fill out title and description.  May include links, pictures, background information, conversations, thoughts, etc.
 2. Create an **Issue specific branch** ([example video link](https://youtube.com/shorts/FJet4ySW_Ek?si=CZyV-cxZNE7YHOsq)).
-   * Open your Issue and click on the "create an issue" link on right hand panel.
-   * Click on "Create branch" button.
+   * Open your Issue and click on the "**create a branch**" link on right hand panel.
+   * Click on [`Create branch`] button.
    * Note: Pull requests from this branch will automatically be linked to this Issue.
 3. Do work on your **Issue specific branch** until you're ready to commit your changes.  Make sure to only stage changes related to your Issue.
 ```
@@ -47,12 +47,13 @@ The 6220 software uses the following procedure for checking changes into the "**
      git push
 ```
 9. Do a pull request to merge your changes into the "**dev**" branch.
-   * In the description, write "Fixes #_IssueNum_" to link the pull request to the Issue.  Example:
+   * In the description or comments, write "Fixes #_IssueNum_" to link the pull request to the Issue and automatically close the Issue after the merge.  Example:
 ```
      Fixes #123
 ```
-   * Optional: Add additional code reviewers
-10. Click on `Squash and merge` to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
+   * Optional: Instead of "Fixes", write "See #123" to link the pull request to the Issue but not close the Issue automatically.
+   * Optional: Add additional code reviewers.
+10. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
@@ -60,7 +61,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
 1. Perform **system test** with "**dev**" branch on Nessie.
 2. If all tests pass, do a pull request to merge the "**dev**" branch into the "**main**" branch.
-3. Click on `Merge commits` to do the merge.
+3. Click on [`Merge commits`] to do the merge.
 
 # Best Practices for Preparing a Commit for a Pull Request
 1. **Make small, focused commits** – Try to make each commit a single logical change (e.g., "Tune Elevator PID filter", not "Get robot working").
