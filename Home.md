@@ -1,8 +1,8 @@
 # Software Team Members
-* Sam: Lead software developer
-* Mason
-* Max
-* Nathan
+* [Sam](https://github.com/SamJinLi): Lead software developer
+* [Mason](https://github.com/jebkerman64)
+* [Max](https://github.com/terabyte-256)
+* [Nathan](https://github.com/tokutofu)
 
 # Project Links
 * [Software Test Platforms](https://github.com/Team-6220/6220_2025/wiki/Software-Test-Platforms)
