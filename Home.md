@@ -1,5 +1,5 @@
 # Software Team Members
-* [Sam](https://github.com/SamJinLi): Lead software developer
+* [Sam](https://github.com/SamJinLi): Team Lead
 * [Mason](https://github.com/jebkerman64)
 * [Max](https://github.com/terabyte-256)
 * [Nathan](https://github.com/tokutofu)
