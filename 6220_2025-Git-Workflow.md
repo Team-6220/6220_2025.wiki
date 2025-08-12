@@ -39,18 +39,18 @@ The 6220 software uses the following procedure for checking changes into the "**
 5. Unit test your changes on Nessie.
 6. Push your changes.
 ```
-7.   git push
+     git push
 ```
-8. Do a pull request to merge your changes into the "**dev**" branch.
+7. Do a pull request to merge your changes into the "**dev**" branch.
    * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
    * Select your **Issue related branch** and click on [`Create pull request`].
    * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
 ```
-9.  The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
+8. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
     * Optional: Add additional code reviewers.
-10. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
+9. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
