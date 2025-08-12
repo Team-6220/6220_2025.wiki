@@ -60,7 +60,16 @@ The 6220 software uses the following procedure for checking changes into the "**
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
 
-**To sum it up**: when you want to work on an issue, open it first, then create a branch. Before you want to start a pull request, _rebase_ on your local repo, test it on Nessie make sure everything work, then start a pull request on github and _squash and merge_ your commits on to dev
+**To sum it up**: When you want to work on an issue, open it first, then create a branch. Before you want to start a pull request, _rebase_ dev branch on your local repo while on your feature branch (if dev is ahead), test it on Nessie make sure everything work, then start a pull request on github and _squash and merge_ your commits on to dev. This should prevent you from have to solve merge requests when you open a pull request.
+
+```
+git checkout your-feature-branch
+git fetch origin
+#Rebase your feature branch onto the latest dev before open a PR
+git rebase origin/dev
+git 
+#Then you open a pull request and squash and merge on github
+```
 
 ## Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
