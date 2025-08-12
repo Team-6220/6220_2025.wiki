@@ -59,6 +59,9 @@ The 6220 software uses the following procedure for checking changes into the "**
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
+
+**To sum it up**: when you want to work on an issue, open it first, then create a branch. Before you want to start a pull request, _rebase_ on your local repo, test it on Nessie make sure everything work, then start a pull request on github and _squash and merge_ your commits on to dev
+
 ## Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
 1. Perform **system test** with "**dev**" branch on Nessie.
