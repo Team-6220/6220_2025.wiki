@@ -36,26 +36,21 @@ The 6220 software uses the following procedure for checking changes into the "**
      git fetch origin
      git rebase origin/dev
 ```
-5. If you have a merge conflict, resolve all of them. Here's a [tutorial video](https://www.youtube.com/watch?v=DloR0BOGNU0) on how to do it.  Commit the changes that resolved the merge conflict.
+5. Unit test your changes on Nessie.
+6. Push your changes.
 ```
-     git add <filenames>
-     git commit -m "your commit message"
+7.   git push
 ```
-6. Unit test your changes on Nessie.
-7. Push your changes.
-```
-     git push
-```
-9. Do a pull request to merge your changes into the "**dev**" branch.
+8. Do a pull request to merge your changes into the "**dev**" branch.
    * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
    * Select your **Issue related branch** and click on [`Create pull request`].
    * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
 ```
-10. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
+9.  The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
     * Optional: Add additional code reviewers.
-11. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
+10. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
