@@ -10,6 +10,9 @@ These are the subsystems that can be called in our code.
 -commented out
 
 ## ElevatorSubsystem
+### Reference links:
+[Tuning an Elevator](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/introduction/tuning-elevator.html)
+[Feedforward control](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/feedforward.html)
 * **setGoal(double goal)** - sets the goal value of the elevator
 * **getGoal()** - returns a double goal value
 * **driveToGoal()** - turns the motors using PID and FeedForward to reach the goal
