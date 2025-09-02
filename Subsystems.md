@@ -23,7 +23,12 @@ These are the subsystems that can be called in our code.
 * **stop()** - stops elevator
 * **resetEncoder()** - resets encoder
 * **elevatorAtGoal()** - returns true if at goal
+
 ## FrontIntakeSubsystem
+### Reference links:
+[Tuning an arm](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/introduction/tuning-vertical-arm.html)
+[neo documentation](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkmax)
+[Feedforward control](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/feedforward.html)
 * **setGoal(double goal)** - sets the goal value of FrontIntake
 * **getGoal()** - returns a double goal value
 * **driveToGoal()** - turns the motors using PID and FeedForward to reach the goal
@@ -32,11 +37,17 @@ These are the subsystems that can be called in our code.
 * **simpleintakeDrive(double input)** - drives Front Intake using raw motor values
 * **getPosition()** - returns position in degrees
 * **controllerAtGoal()** - returns true if at goal
+
 ## LEDCANdle
+### Reference links:
+[candle API docs](https://team2168.org/javadoc/com/ctre/phoenix/led/CANdle.html)
 * **setColor(int r, int g, int b)** - sets led strip to rgb colors
 * **setError()** - sets led strip to error status
 **There are more color specific functions that would be too repetitive to list here**
+
 ## PhotonVisionSubsystem
+### Reference links:
+[main page of documentation](https://docs.photonvision.org/en/latest/)
 * **getCameras()** - returns all cameras
 * **getResults()** - returns all results
 * **getBestResult()** - returns best result
@@ -45,6 +56,9 @@ These are the subsystems that can be called in our code.
 ## timer
 --unused
 ## SparkMaxWristSubsytem
+### Reference links:
+[sparkmax documentation](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkmax)
+[Feedforward control](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/feedforward.html)
 * **setGoal(double goal)** - sets the goal value of the wrist
 * **getGoalPosition()** - returns a double goal value
 * **driveToGoal()** - turns the motors using PID and FeedForward to reach the goal
