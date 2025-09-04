@@ -27,7 +27,9 @@ These are the subsystems that can be called in our code.
 ## FrontIntakeSubsystem
 ### Reference links:
 [Tuning an arm](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/introduction/tuning-vertical-arm.html)
-[neo documentation](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkmax)
+[Spark MAX API](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkmax)
+[Rev lib documentation](https://docs.revrobotics.com/revlib)
+[REV Lib github repo (examples)]( https://github.com/REVrobotics/REVLib-Examples)
 [Feedforward control](https://docs.wpilib.org/en/stable/docs/software/advanced-controls/controllers/feedforward.html)
 * **setGoal(double goal)** - sets the goal value of FrontIntake
 * **getGoal()** - returns a double goal value
