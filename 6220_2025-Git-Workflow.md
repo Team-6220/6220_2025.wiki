@@ -31,7 +31,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git add <filenames>
      git commit -m "your commit message"
 ``` 
-4. If the "**dev**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.  Here's a [tutorial video](https://www.youtube.com/watch?v=DkWDHzmMvyg) on rebasing.
+4. If the "**dev**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
 ```
      git fetch origin
      git rebase origin/dev
