@@ -41,6 +41,31 @@ The 6220 software uses the following procedure for checking changes into the "**
 ```
      git push
 ```
+**Important:**You _never_ want to rebase dev on to a feature branch if that branch had already been merged/squah and merged on to dev. That will cause you to have duplicated changes (see below for a quick demo). Make a new issue then make a new branch instead (it's a lot of work if you only missed 1 line but it prevents duplicated history)
+```
+before merge:
+dev:     A---B
+feature:      \---C---D---E
+after squash and merge (squah and merge is S):
+dev:     A---B---S
+feature:      \---C---D---E
+
+If you rebase dev onto feature again, you're reapplying the things that's already in dev
+```
+
+**Important:**If you want to keep working on the branch after you rebase (1st of all you shouldn't start a pull request nor merge/squash merge it into dev), you need to do a few thingsyou had already published that branch to remote (use ```git branch -a``` to see if you have a remote branch, if there is two branches that have the same name and one of them say something like ```remote/origin/your_branch_name```, you have published your branch), you have to do two things
+> 1. When you're pushing, do ```git push --force-with-lease```(git might give you a warning if someone else pushed stuff to the branch and you don't have it on your local repo, if that's the case you should consult ChatGPT to figure  things out)
+> 2. Tell the other people who are working on that branch to stash everything they want to keep.
+> Then run
+> ```
+> git fetch origin
+> git checkout <branch>
+> git reset --hard origin/<branch>
+> ```
+> Git reset --hard means to throw away _all _the staged local changes and make your local branch exactly match the remote branch.
+> Then they can run ```git stash pop``` to re-apply those changes
+
+
 7. Do a pull request to merge your changes into the "**dev**" branch.
    * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
    * Select your **Issue related branch** and click on [`Create pull request`].
