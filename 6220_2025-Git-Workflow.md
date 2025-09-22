@@ -41,7 +41,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 ```
      git push
 ```
-**Important:**You _never_ want to rebase dev on to a feature branch if that branch had already been merged/squah and merged on to dev. That will cause you to have duplicated changes (see below for a quick demo). Make a new issue then make a new branch instead (it's a lot of work if you only missed 1 line but it prevents duplicated history)
+**Important:** You _never_ want to rebase dev on to a feature branch if that branch had already been merged/squah and merged on to dev. That will cause you to have duplicated changes (see below for a quick demo). Make a new issue then make a new branch instead (it's a lot of work if you only missed 1 line but it prevents duplicated history)
 ```
 before merge:
 dev:     A---B
@@ -53,7 +53,7 @@ feature:      \---C---D---E
 If you rebase dev onto feature again, you're reapplying the things that's already in dev
 ```
 
-**Important:**If you want to keep working on the branch after you rebase (1st of all you shouldn't start a pull request nor merge/squash merge it into dev), you need to do a few thingsyou had already published that branch to remote (use ```git branch -a``` to see if you have a remote branch, if there is two branches that have the same name and one of them say something like ```remote/origin/your_branch_name```, you have published your branch), you have to do two things
+**Important:** If you want to keep working on the branch after you rebase (1st of all you shouldn't start a pull request nor merge/squash merge it into dev), you need to do a few things.
 > 1. When you're pushing, do ```git push --force-with-lease```(git might give you a warning if someone else pushed stuff to the branch and you don't have it on your local repo, if that's the case you should consult ChatGPT to figure  things out)
 > 2. Tell the other people who are working on that branch to stash everything they want to keep.
 > Then run
@@ -90,6 +90,8 @@ git rebase origin/dev
 git 
 #Then you open a pull request and squash and merge on github
 ```
+
+**Important:** _Never_ merge the same branch into both `dev` and a feature branch! For shared updates (like WPILib version bumps), create the update branch from `dev`, make your changes, and merge it back into `dev`. Then, rebase your feature branches onto `dev` to pick up the update. Merging the same update branch into both `dev` and a feature branch will create duplicate history when you later rebase `dev` onto `feature-branch`.
 
 ## Updating the "main" Branch
 The 6220 software uses the following procedure for checking changes into the "**main**" branch:
