@@ -24,31 +24,38 @@ The 6220 software uses the following procedure for checking changes into the "**
    * Fill out title and description.  May include links, pictures, background information, conversations, thoughts, etc.
 2. Create an **Issue specific branch** ([example video link](https://youtube.com/shorts/FJet4ySW_Ek?si=CZyV-cxZNE7YHOsq)).
    * Open your Issue and click on the "**create a branch**" link on right hand panel.
-   * Click on [`Create branch`] button.
+   * Click on [`Create branch`] button.  You will get a pop-up window with commands to checkout the branch.  Use these commands in step 3.
    * Note: Pull requests from this branch will automatically be linked to this Issue.
-3. Do work on your **Issue specific branch** until you're ready to commit your changes.  Make sure to only stage changes related to your Issue.
+3. Clone the git repo and check out your **Issue specific branch**
+```
+     git clone https://github.com/Team-6220/6220_2025.git
+     cd 6220_2025
+     git fetch origin
+     git checkout <Issue-specific-branch>
+```
+4. Do work on your **Issue specific branch** until you're ready to commit your changes.  Make sure to only stage changes related to your Issue.
 ```
      git add <filenames>
      git commit -m "your commit message"
 ``` 
-**NOTE**: If you want to add all the files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git stagint interactively.
+**NOTE**: If you want to add all the files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git staging interactively.
 
-4. If the "**dev**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
+5. If the "**dev**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
 ```
      git fetch origin
      git rebase origin/dev
 ```
-5. Unit test your changes on Nessie.
-6. Push your changes.
+6. Unit test your changes on Nessie.
+7. Push your changes.
 ```
      git push
 ```
-**Important:** You _never_ want to rebase dev on to a feature branch if that branch had already been merged/squah and merged on to dev. That will cause you to have duplicated changes (see below for a quick demo). Make a new issue then make a new branch instead (it's a lot of work if you only missed 1 line but it prevents duplicated history)
+**Important:** You _never_ want to rebase dev on to a feature branch if that branch had already been merged/squash and merged on to dev. That will cause you to have duplicated changes (see below for a quick demo). Make a new issue then make a new branch instead (it's a lot of work if you only missed 1 line but it prevents duplicated history)
 ```
 before merge:
 dev:     A---B
 feature:      \---C---D---E
-after squash and merge (squah and merge is S):
+after squash and merge (squash and merge is S):
 dev:     A---B---S
 feature:      \---C---D---E
 
@@ -70,7 +77,7 @@ For more information you can watch [this video](https://youtu.be/lH3ZkwbVp5E?t=6
 > Then they can run `git stash pop`to re-apply those changes and commit them if they want or keep working on it. They should be able to run `git push` without the `--force-with-lease" tag and resume their normal workflow.
 
 
-7. Do a pull request to merge your changes into the "**dev**" branch.
+8. Do a pull request to merge your changes into the "**dev**" branch.
    * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
    * Select your Issue related branch (eg. #80 New wrist encoder offset) and click on [`Create pull request`].
    * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
@@ -78,9 +85,10 @@ For more information you can watch [this video](https://youtu.be/lH3ZkwbVp5E?t=6
      Fixes #123
 ```
 Note: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
-8. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
+
+9. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
     * Optional: Add additional code reviewers.
-9. Click on [`Squash and merge`] to merge your changes to "**dev**" once approved by 2025-reviewers.  All your changes will be squashed into a single commit.
+10. Click on [`Squash and merge`] to merge your changes to "**dev**" once approved by 2025-reviewers.  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
