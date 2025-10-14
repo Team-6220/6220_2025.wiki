@@ -31,6 +31,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git add <filenames>
      git commit -m "your commit message"
 ``` 
+**NOTE**: If you want to add all the files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git stagint interactively.
 4. If the "**dev**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
 ```
      git fetch origin
@@ -53,9 +54,11 @@ feature:      \---C---D---E
 If you rebase dev onto feature again, you're reapplying the things that's already in dev
 ```
 
-**Important:** If you want to keep working on the branch after you rebase (1st of all you shouldn't start a pull request nor merge/squash merge it into dev), you need to do a few things.
-> 1. When you're pushing, do ```git push --force-with-lease```(git might give you a warning if someone else pushed stuff to the branch and you don't have it on your local repo, if that's the case you should consult ChatGPT to figure  things out)
-> 2. Tell the other people who are working on that branch to stash everything they want to keep.
+**Important:** If someone else want to keep working on the branch after you rebase OR **before you start a pull request if you're done**, you need to do a few things.
+> 1. When you're pushing, do ```git push --force-with-lease```(git might give you a warning if someone else pushed stuff to the branch and you don't have it on your local repo, if that's the case you should consult ChatGPT to figure  things out, most likely you'll have to rebase local to remote after you pulled remote)
+Stop here if you want to make a pull request. Proceed if someone else is working on it.
+> 2. Tell the other people who are working on that branch to stash everything they want to keep. `git stash` (Note: if you have untracked files, aka new files that you created and you want to stash it with them, use `git stash -u`)
+For more information you can watch [this video](https://youtu.be/lH3ZkwbVp5E?t=65)
 > Then run
 > ```
 > git fetch origin
@@ -63,19 +66,19 @@ If you rebase dev onto feature again, you're reapplying the things that's alread
 > git reset --hard origin/<branch>
 > ```
 > Git reset --hard means to throw away _all _the staged local changes and make your local branch exactly match the remote branch.
-> Then they can run ```git stash pop``` to re-apply those changes
+> Then they can run `git stash pop`to re-apply those changes and commit them if they want or keep working on it. They should be able to run `git push` without the `--force-with-lease" tag and resume their normal workflow.
 
 
 7. Do a pull request to merge your changes into the "**dev**" branch.
    * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
-   * Select your **Issue related branch** and click on [`Create pull request`].
+   * Select your Issue related branch (eg.  and click on [`Create pull request`].
    * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
 ```
 8. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
     * Optional: Add additional code reviewers.
-9. Click on [`Squash and merge`] to merge your changes to "**dev**".  All your changes will be squashed into a single commit.
+9. Click on [`Squash and merge`] to merge your changes to "**dev**" once approved by 2025-reviewers.  All your changes will be squashed into a single commit.
 
 **Note**: Avoid making multiple pull requests from a single **Issue specific branch**. If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
@@ -87,7 +90,7 @@ git checkout your-feature-branch
 git fetch origin
 #Rebase your feature branch onto the latest dev before open a PR
 git rebase origin/dev
-git 
+git push --force-with-lease
 #Then you open a pull request and squash and merge on github
 ```
 
