@@ -32,6 +32,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git commit -m "your commit message"
 ``` 
 **NOTE**: If you want to add all the files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git stagint interactively.
+
 4. If the "**dev**" branch has changed while you were working and you haven't done a previous pull request from the **Issue specific branch**, then rebase your **Issue specific branch** first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
 ```
      git fetch origin
