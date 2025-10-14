@@ -72,11 +72,12 @@ For more information you can watch [this video](https://youtu.be/lH3ZkwbVp5E?t=6
 
 7. Do a pull request to merge your changes into the "**dev**" branch.
    * Go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
-   * Select your Issue related branch (eg.  and click on [`Create pull request`].
+   * Select your Issue related branch (eg. #80 New wrist encoder offset) and click on [`Create pull request`].
    * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
 ```
+    Note: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
 8. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
     * Optional: Add additional code reviewers.
 9. Click on [`Squash and merge`] to merge your changes to "**dev**" once approved by 2025-reviewers.  All your changes will be squashed into a single commit.
