@@ -22,4 +22,5 @@ Note: You need to at least be a member or a owner to create repository in the te
 
 # What should I do now?
 If this is for competition, you should set up a `dev` branch, and make `dev` the default branch (optional but strongly recommanded). You should make a dev/main protection so that people can't just straight merge into them and contaiminate them. [Look at our 2025 repo for an example](https://github.com/Team-6220/6220_2025/settings/rules)
+
 Note: All branch rules are optoinal. If you want to add more rules you can, just make sure you know what they are. For example at the time this is written we do not have require linear history on for neither `dev` nor `main` because we don't need it. If you think it is a good idea and you're willing to teach everyone how to keep a linear history, I would recommand turning that on because that would make git workflow cleaner.
