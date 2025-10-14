@@ -77,7 +77,7 @@ For more information you can watch [this video](https://youtu.be/lH3ZkwbVp5E?t=6
 ```
      Fixes #123
 ```
-    Note: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
+Note: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
 8. The **2025-reviewers** team is automatically assigned to review your pull request.  Wait for one of them to approve.
     * Optional: Add additional code reviewers.
 9. Click on [`Squash and merge`] to merge your changes to "**dev**" once approved by 2025-reviewers.  All your changes will be squashed into a single commit.
