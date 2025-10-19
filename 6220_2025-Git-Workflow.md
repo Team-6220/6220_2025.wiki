@@ -30,16 +30,17 @@ The 6220 software uses the following procedure for checking changes into the "**
    * In GitHub, open your Issue and click on the "**create a branch**" link on right hand panel.
    * Click on [`Create branch`] button.
    * Note: Pull requests from this branch will automatically be linked to this Issue.
-### 3. In Visual Studio Code, clone the git repo and check out your "**Issue-specific-branch**".
-   * In Visual Studio Code, at the bottom left of the window, click on the branch symbol.  Select the "**Issue-Specific-branch**" you want to work on. 
+### 3. In VSCode, clone the git repo and check out your "**Issue-specific-branch**".
+   * In VSCode, at the bottom left of the window, click on the branch symbol.  Select the "**Issue-Specific-branch**" you want to work on. 
 ### 4. Do work on your "**Issue-specific-branch**" until you're ready to commit your changes.
+   * In VSCode, modify the source code and test your changes. 
 ### 5. Stage and commit your changes.  Make sure to only stage changes related to your Issue.
-   * In Visual Studio Code, go to the TERMINAL window (bottom right) and do the following:
+   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
 ```
      git add <filenames>
      git commit -m "your commit message"
 ``` 
-- **NOTE**: If you want to add all the files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git staging interactively.
+- **NOTE**: If you want to stage all the changed files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git staging interactively.
 
 ### 6. Rebase your "**Issue-specific-branch**" (if necessary)
    * If the "**dev**" branch has changed while you were working, then rebase your "**Issue-specific-branch**" first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
@@ -60,17 +61,12 @@ The 6220 software uses the following procedure for checking changes into the "**
      Fixes #123
 ```
    * **Note**: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
-
-   * **Note**: If you want to cancel your pull request, you must do so before the Sam does the merge to "**dev**".
-
+   * **IMPORTATANT**: If you want to cancel your pull request, you **MUST** do so **BEFORE** Sam does the merge to "**dev**".  Once the merge to "**dev**" is complete, you must create a new Issue to fix any remaining problems.
 ### 10. The **2025-reviewers** team is automatically assigned to review your pull request.
    * One of the **2025-reviewers** team will need to approve the pull request before it can be merged to "**dev**".
    * Optional: You can add additional reviewers if you want specific people to review it as well.
-
 ### 11. Sam will click on [`Squash and merge`] to merge your changes to "**dev**".
-
    * All your changes will be squashed into a single commit.
-
    * **Note**: Avoid making multiple pull requests from a single "**Issue-specific-branch**". If you try to rebase after you've already merged a commit to the "**dev**" branch, it will mess up the history of the "**dev**" branch.
 
 # Collaborating on an "Issue-specific-branch"
