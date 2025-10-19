@@ -31,7 +31,7 @@ The 6220 software uses the following procedure for checking changes into the "**
    * Click on [`Create branch`] button.
    * Note: Pull requests from this branch will automatically be linked to this Issue.
 ### 3. In VSCode, clone the git repo and check out your "**Issue-specific-branch**".
-   * In VSCode, at the bottom left of the window, click on the branch symbol.  Select the "**Issue-Specific-branch**" you want to work on. 
+   * In VSCode, at the bottom left of the window, click on the branch symbol.  Select the "**Issue-specific-branch**" you want to work on. 
 ### 4. Do work on your "**Issue-specific-branch**" until you're ready to commit your changes.
    * In VSCode, modify the source code and test your changes. 
 ### 5. Stage and commit your changes.  Make sure to only stage changes related to your Issue.
@@ -55,13 +55,16 @@ The 6220 software uses the following procedure for checking changes into the "**
 ```
 ### 9. Do a pull request to merge your changes into the "**dev**" branch.
    * In GitHub, go to the [Pull Requests](https://github.com/Team-6220/6220_2025/pulls) tab and click on [`New pull request`].
-   * Select your Issue related branch (eg. #80 New wrist encoder offset) and click on [`Create pull request`].
-   * In the description or comments, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
+   * Click on [`compare: dev`] and select your "**Issue-specific-branch**" (eg. #80 New wrist encoder offset).
+   * Click on [`Create pull request`].
+   * Modify title (commit message) if desired
+   * In the description, write `Fixes #<IssueNum>` to link the pull request to the Issue and automatically close the Issue after the merge. Optionally, write `See #<IssueNum>` instead to link to the Issue but not close it. Example:
 ```
      Fixes #123
 ```
+   * Click on [`Create pull request`].
+   * **IMPORTATANT**: If you want to cancel your pull request, you **MUST** do so **BEFORE** Sam does the merge to "**dev**".  Once the merge to "**dev**" is complete, you must create a new Issue to fix any remaining problems.  Click on [`Close pull request`] to cancel.
    * **Note**: If you created the branch from an issue, the issue will be automatically linked. If no issue is linked, you can always go to the right and link with the issue under "Development" section.
-   * **IMPORTATANT**: If you want to cancel your pull request, you **MUST** do so **BEFORE** Sam does the merge to "**dev**".  Once the merge to "**dev**" is complete, you must create a new Issue to fix any remaining problems.
 ### 10. The **2025-reviewers** team is automatically assigned to review your pull request.
    * One of the **2025-reviewers** team will need to approve the pull request before it can be merged to "**dev**".
    * Optional: You can add additional reviewers if you want specific people to review it as well.
