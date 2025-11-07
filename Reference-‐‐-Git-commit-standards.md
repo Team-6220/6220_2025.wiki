@@ -6,16 +6,29 @@ In short:
 
 ## How do I do it?
 ### Through Github Desktop (easier)
-Click on the check box on the left to stage/unstage files that you want to commit. You can click on each file to see what you changed and click on each line that's changed if you want to have multiple commits for the same file. Just make sure you have both the left and right side selected if you changed something. The left is the original line that you deleted, and (if you changed it), it will show up on the right. If you just added something it will just show up on the right. If you deleted something it will only show up at the left.
+0. Make changes & save your files
+Open github desktop, choose the right repo and branch from the top bar
+1. Click on the check box on the left to stage/unstage files that you want to commit. You can click on each file to see what you changed and click on each line that's changed if you want to have multiple commits for the same file.
+Note: Make sure you have both the left and right side selected if you changed something. The left is the original line that you deleted, and (if you changed it), it will show up on the right. If you just added something it will just show up on the right. If you deleted something it will only show up at the left.
 
-Commit title (top box on the bottom left hand corner): Make a descriptive commit message. Unless if you just modified 1 file (which is unlikely), you will have to write a summary of what you did (e.g. deleted defaut comments to make things look nicer). This will show up as the title when you click "history" on the top right corner.
+2. Write a descriptive commit title, located at the bottom left hand.
+Note: Unless if you just modified 1 file (which is unlikely), you will have to write a summary of what you did (e.g. `Deleted defaut comments to make things look nicer`; `Changed aiming from camera relative to robot relative`). This will show up as the title when you click "history" on the top right corner.
 
-Commit description: This is where you can describe what you did in detail. Right click on each file you've changed and choose "copy relative path", paste it into the description, then write about what you changed in that file.
+3. Write a detailed commit description. Right click on each file you've changed and choose "copy relative path", paste it into the description, then write about what you changed in that file.
 
-Then you can commit the changes. If you want your commit to be on the remote repo, push them. If you just want to keep it for yourself and undo it later to make it better, don't push. Once you push it's hard to revert it.
+4. Commit the changes. If you want your commit to be on the remote repo and for other people to see, push them. If you just want to keep it for yourself and undo it later to make it better, don't push.
+Note: Once you push it's hard to revert it.
 
+***
+Discarding in github desktop:
+### Why discard?
+If you want to delete all your changes or specific lines of changes, you can discard them by right clicking on the file/line that you modified.
+Important Note: **You will not be able to restore the discarded changes/additions**. If you would want to keep it, stash it instead.
+
+Stashing in github desktop:
+Right above the list of files changed there's a line that says "x changed files". Right click over it and choose "stash all changes". You can reapply it whne you're ready by clicking on "Stashed Changes" right above the commit message or run `git stash list` to see it in the command line.
 ### Through Powershell in VSCode
-below is the way to do it in vscode's editor.
+Note: you can call out the powershell by clicking `ctrl` and ``` at the same time.
 
 If you haven't, type `git config --global core.editor "code --new-window --wait"` into your terminal, this allows you to use VS code to edit things instead of VIM. (Note: Wanna change back? do `git config --global core.editor "vim"`)
 
