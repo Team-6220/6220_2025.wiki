@@ -21,7 +21,8 @@ Note: Once you push it's hard to revert it.
 
 ***
 Discarding in github desktop:
-### Why discard?
+
+Why discard?
 If you want to delete all your changes or specific lines of changes, you can discard them by right clicking on the file/line that you modified.
 Important Note: **You will not be able to restore the discarded changes/additions**. If you would want to keep it, stash it instead.
 
