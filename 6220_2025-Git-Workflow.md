@@ -76,7 +76,7 @@ The 6220 software uses the following procedure for checking changes into the "**
 Sometimes, you may want to collaborate with other programmers on an "**Issue-specific-branch**". You can do this by pushing your changes, but not doing a pull request. Use the following procedure:
 
 ### 1. Commit your changes.
-   * In Visual Studio Code, go to the TERMINAL window (bottom right) and do the following:
+   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
 ```
      git add <filenames>
      git commit -m "your commit message"
@@ -87,7 +87,7 @@ Sometimes, you may want to collaborate with other programmers on an "**Issue-spe
 ```
 ### 3. Notify the other programmer(s) that the **Issue-specific-branch"** has been updated in GitHub.
 ### 4. Other programmers should do the following to get the latest updates from GitHub:
-   * In Visual Studio Code, click the branch icon (in the lower left corner) and select the **"Issue-specific-branch"** in the drop down menu.
+   * In VSCode, click the branch icon (in the lower left corner) and select the **"Issue-specific-branch"** in the drop down menu.
    * If the **"Issue-specific-branch"** isn't there, select the **dev** branch, then click on the "Refresh" icon (top left of window).  Then try to select the **"Issue-specific-branch"** again.
 
 # Updating the "main" Branch
