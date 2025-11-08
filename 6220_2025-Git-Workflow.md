@@ -31,7 +31,11 @@ The 6220 software uses the following procedure for checking changes into the "**
    * Click on [`Create branch`] button.
    * Note: Pull requests from this branch will automatically be linked to this Issue.
 ### 3. In VSCode, clone the git repo and check out your "**Issue-specific-branch**".
-   * In VSCode, at the bottom left of the window, click on the branch symbol.  Select the "**Issue-specific-branch**" you want to work on. 
+   * In VSCode, go to the TERMINAL window (bottom right) and do the following:
+```
+     git fetch origin
+     git checkout <Issue-specific-branch>
+``` 
 ### 4. Do work on your "**Issue-specific-branch**" until you're ready to commit your changes.
    * In VSCode, modify the source code and test your changes. 
 ### 5. Stage and commit your changes.  Make sure to only stage changes related to your Issue.
