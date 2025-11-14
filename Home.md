@@ -10,4 +10,4 @@
 * [Git Workflow](https://github.com/Team-6220/6220_2025/wiki/6220_2025-Git-Workflow): Instructions for submitting code changes to the robot software.
 * [Google Coding Style Guide](https://google.github.io/styleguide/javaguide.html):  Google coding style documentation.
 * [Software 101 Slides](https://docs.google.com/presentation/d/1EbzjLLtB3FjUQma-jc5IIy3q8Me_I4y97stEkOWCQmc/edit?slide=id.g366cfa6eb3a_0_0#slide=id.g366cfa6eb3a_0_0):  Summer Robotics Camp 2025, software presentation slides.
-* [All other software resources] (https://docs.google.com/document/d/1PhdgW_BXrYpx1FcYcolOTJTrU14Aw_eQdzMzXUORtNU/edit?tab=t.0)
+* [All other software resources](https://docs.google.com/document/d/1PhdgW_BXrYpx1FcYcolOTJTrU14Aw_eQdzMzXUORtNU/edit?tab=t.0)
