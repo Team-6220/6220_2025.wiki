@@ -7,6 +7,6 @@ The 6220 robot code is written in Java and stored on GitHub. The following resou
    * [Robot Code Basics](https://www.youtube.com/watch?v=VoxeXqy1bdQ&t=78s): Overview of how the robot code works.
 
 ### Git
-   * [Git Overview](https://www.youtube.com/watch?v=e9lnsKot_SQ): Covers basic concepts of cloning, staging, committing and pushing.
-   * [Learn Git: Introduction](https://www.codecademy.com/enrolled/courses/learn-git-introduction): Introductory course on Git
-   * [Learn Git: Branching and Collaboration](https://www.codecademy.com/enrolled/courses/learn-git-branching-and-collaboration): Next level course on Git branching, merging, and collaboration
+   * [Git Overview](https://www.youtube.com/watch?v=e9lnsKot_SQ): Short video.  High level overview of cloning, staging, committing and pushing.
+   * [Learn Git: Introduction](https://www.codecademy.com/enrolled/courses/learn-git-introduction): Introductory course on Git. Covers changing, staging, and committing code. (approx. 1 hour)
+   * [Learn Git: Branching and Collaboration](https://www.codecademy.com/enrolled/courses/learn-git-branching-and-collaboration): Next level course on Git.  Covers cloning, branching, merging, and pushing code.  (approx. 1 hour)
