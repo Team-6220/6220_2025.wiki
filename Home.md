@@ -1,3 +1,5 @@
+# Software Master Document
+[This Google Doc](https://docs.google.com/document/d/1PhdgW_BXrYpx1FcYcolOTJTrU14Aw_eQdzMzXUORtNU/edit?tab=t.0) contains additional resources that may not be on this wiki. A lot is overlap
 # Software Team Members
 * [Sam](https://github.com/SamJinLi): Team Lead
 * [Mason](https://github.com/jebkerman64)
