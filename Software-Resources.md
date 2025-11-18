@@ -2,9 +2,9 @@ The 6220 robot code is written in Java and stored on GitHub. The following resou
 
 ### Java
    * [Intro to Java](https://www.codecademy.com/learn/java-introduction): Codecademy Java tutorial for beginners.
-
+   * [List of things you want to know before you go into FRC programming for Java](https://www.codecademy.com/learn/java-introduction): If you want to AI secions that you don't understand.
 ### FRC Robot Code
-   * [Robot Code Basics](https://www.youtube.com/watch?v=VoxeXqy1bdQ&t=78s): Overview of how the robot code works.
+   * [Robot Code Basics](https://www.youtube.com/watch?v=VoxeXqy1bdQ&t=78s): Overview of how the robot code is organized.
 
 ### Git
    * [Git Overview](https://www.youtube.com/watch?v=e9lnsKot_SQ): Short video.  High level overview of cloning, staging, committing and pushing.
