@@ -45,6 +45,7 @@ The 6220 software uses the following procedure for checking changes into the "**
      git commit -m "your commit message"
 ``` 
 - **NOTE**: If you want to stage all the changed files, then just do `git add .`. If you want to select lines on which to commit and which not to commit, use the GUI or search up how to do git staging interactively.
+- **NOTE**: You should have good commit messages. For how to write good commit messages, look [here](https://github.com/Team-6220/6220_2025/wiki/Reference-%E2%80%90%E2%80%90-Git-commit-standards)
 
 ### 6. Rebase your "**Issue-specific-branch**" (if necessary)
    * If the "**dev**" branch has changed while you were working, then rebase your "**Issue-specific-branch**" first.  Here's a [tutorial video](https://youtu.be/DkWDHzmMvyg?t=131) on rebasing.
