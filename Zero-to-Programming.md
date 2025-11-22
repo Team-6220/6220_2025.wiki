@@ -1,15 +1,51 @@
-The 6220 robot code is written in Java and stored on GitHub. The following resources are recommended for programmers:
+A **Programmer**, you want to be?  Then follow the steps below and you will go from being a naive, young Padawan to an FRC Jedi!
 
-### Java
-   * [Intro to Java](https://www.codecademy.com/learn/java-introduction): Codecademy Java tutorial for beginners.
-   * [List of things you want to know before you go into FRC programming for Java](https://www.codecademy.com/learn/java-introduction): If you want to AI secions that you don't understand.
-### FRC Robot Code
-   * [Robot Code Basics](https://www.youtube.com/watch?v=VoxeXqy1bdQ&t=78s): Overview of how the robot code is organized.
+***
 
-### Git
-   * [Git Overview](https://www.youtube.com/watch?v=e9lnsKot_SQ): Short video.  High level overview of cloning, staging, committing and pushing.
-   * [Learn Git: Introduction](https://www.codecademy.com/enrolled/courses/learn-git-introduction): Introductory course on Git. Covers changing, staging, and committing code. (approx. 1 hour)
-   * [Learn Git: Branching and Collaboration](https://www.codecademy.com/enrolled/courses/learn-git-branching-and-collaboration): Next level course on Git.  Covers cloning, branching, merging, and pushing code.  (approx. 1 hour)
+## Step 1: Learn Java
+1. If you need to learn Java, complete this Codecademy tutorial for beginners:
+[Intro to Java](https://www.codecademy.com/learn/java-introduction)
 
-### VS Code
-   * [Here is a great video to get started](https://www.youtube.com/watch?v=B-s71n0dHUk) [here is the playlist](https://www.youtube.com/watch?v=B-s71n0dHUk&list=PLj6YeMhvp2S5UgiQnBfvD7XgOMKs3O_G6).
+***
+
+## Step 2: Set Up Your Computer's Work Environment
+1. Install WPILib VS Code on your computer. This is the environment you will develop your robot code in.
+[WPILib VS Code Installation Instructions](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html)
+2. Learn how VS Code is used by watching this video:
+[Overview of VS Code](https://www.youtube.com/watch?v=B-s71n0dHUk)
+3. Review WPILib VS Code documentation:
+[VS Code Overview](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/index.html)
+4. Ask senior programmers for help with installing the robot software
+
+***
+
+## Step 3: Study the FRC Robot Code
+1. Learn how the robot code is organized by watching this video:
+[Robot Code Basics](https://www.youtube.com/watch?v=VoxeXqy1bdQ&t=78s)
+2. Read about Nessie's subsystems:
+[Subsystems of the 2025 robot code](https://github.com/Team-6220/6220_2025/wiki/Subsystems)
+
+***
+
+## Step 4: Learn How to Debug Robot Code
+1. Ask senior programmers to teach you how to build, download, and run robot code.
+2. Ask senior programmers to teach you about debugging tools, techniques, and strategies
+3. Do debugging challenges provided by senior programmers.
+
+***
+
+## Step 5: Learn Git
+1. Get a high level overview of how Git works by watching this short video on cloning, staging, committing, and pushing:
+[Git Overview](https://www.youtube.com/watch?v=e9lnsKot_SQ)
+2. Complete this 1 hour, introductory course on Git basics (changing, staging, and committing code):
+[Learn Git: Introduction](https://www.codecademy.com/enrolled/courses/learn-git-introduction)
+3. Complete this 1 hour course on collaborating with Git (cloning, branching, merging, and pushing):
+[Learn Git: Branching and Collaboration](https://www.codecademy.com/enrolled/courses/learn-git-branching-and-collaboration)
+
+***
+
+## Step 6: Learn the 6220 Git Workflow
+1. Go to the "6220 GIt Workflow" page and study "Updating the Dev Branch": 
+[Git workflow](https://github.com/Team-6220/6220_2025/wiki/6220_2025-Git-Workflow)
+2. Follow the instructions under "Updating the Dev Branch" to make some code changes and do a pull request.  Ask senior programmers for help if needed.
+
