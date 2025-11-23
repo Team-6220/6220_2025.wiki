@@ -1,5 +1,5 @@
 # Zero to Programming
-[Zero to Programming](https://github.com/Team-6220/6220_2025/wiki/Zero-to-Programming): Step-by-step guide to becoming a 6220 programmer
+* [Zero to Programming](https://github.com/Team-6220/6220_2025/wiki/Zero-to-Programming): Step-by-step guide to becoming a 6220 programmer
 
 # Software Team Members
 * [Sam](https://github.com/SamJinLi): Team Lead
