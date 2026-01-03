@@ -20,8 +20,8 @@ A **Programmer**, you want to be?  Then follow the steps below and you will go f
 ***
 
 ## Step 3: Study the FRC Robot Code
-1. Learn how the robot code is organized by watching this video:
-[Robot Code Basics](https://www.youtube.com/watch?v=VoxeXqy1bdQ&t=78s)
+1. Learn the robot code basics by watching this video series:
+[FRC 0 to Autonomous](https://www.youtube.com/@0ToAuto)
 2. Read about Nessie's subsystems:
 [Subsystems of the 2025 robot code](https://github.com/Team-6220/6220_2025/wiki/Subsystems)
 
