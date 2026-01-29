@@ -24,6 +24,8 @@ A **Programmer**, you want to be?  Then follow the steps below and you will go f
 [FRC 0 to Autonomous](https://www.youtube.com/@0ToAuto)
 2. Read about Nessie's subsystems:
 [Subsystems of the 2025 robot code](https://github.com/Team-6220/6220_2025/wiki/Subsystems)
+3. Learn about good basic programming guidelines:
+[Robot Programming Guidelines](https://docs.google.com/document/d/1CstEgENgADxKOtCsWAYpbbxjQBEyFcSHaOK19vQyX8I/edit?usp=sharing)
 
 ***
 
