@@ -31,7 +31,7 @@ A **Programmer**, you want to be?  Then follow the steps below and you will go f
 
 ## Step 4: Learn How to Debug Robot Code
 1. Ask senior programmers to teach you how to build, download, and run robot code.
-2. Learn to develop reliable code with [Unit Testing & Debug Logging](https://github.com/Team-6220/6220_2026/wiki/Unit-Testing-and-Debug-Logging).
+2. Learn how to develop more reliable code by reading this programming guide: [Unit Testing & Debug Logging](https://github.com/Team-6220/6220_2026/wiki/Unit-Testing-and-Debug-Logging)
 3. Ask senior programmers to teach you about debugging tools, techniques, and strategies
 4. Do debugging challenges provided by senior programmers.
 
