@@ -3,7 +3,7 @@ A **Programmer**, you want to be?  Then follow the steps below and you will go f
 ***
 
 ## Step 1: Learn Java
-1. If you need to learn Java, complete this Codecademy tutorial for beginners:
+1. If you need to learn Java, complete this 6 hour Codecademy tutorial for beginners:
 [Intro to Java](https://www.codecademy.com/learn/java-introduction)
 
 ***
