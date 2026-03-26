@@ -29,7 +29,7 @@ ctrl + ` — brings out the terminal
 
 `Ctrl + w` - closes the current tab/file
 
-## Git
+# Git
 Some good git alias that have good results:
 ```
 [alias]
