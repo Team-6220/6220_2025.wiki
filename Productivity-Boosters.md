@@ -29,6 +29,9 @@ ctrl + ` — brings out the terminal
 
 `Ctrl + w` - closes the current tab/file
 
+## Helpful plugin
+Git lens. Install it via VScode's extention (click `ctrl + shift + x` to bring it out) -- it display commit author info and date info among other stuff right next to the lines when you edit them, very useful for tracing data flows
+
 # Git
 Some good git alias that have good results:
 ```
