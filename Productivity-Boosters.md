@@ -33,7 +33,9 @@ ctrl + ` — brings out the terminal
 Git lens. Install it via VScode's extention (click `ctrl + shift + x` to bring it out) -- it display commit author info and date info among other stuff right next to the lines when you edit them, very useful for tracing data flows
 
 # Git
-Some good git alias that have good results:
+## Git alias
+You can read more about them [here](https://git-scm.com/book/en/v2/Git-Basics-Git-Aliases) but essentially aliases are things you can call in git to run as a shorthand for certain things (you can see from the list I have a very cool log)
+Core editor allows you to edit things in vscode rather than built in VIM (default).
 ```
 [alias]
 	st = status
@@ -43,8 +45,6 @@ Some good git alias that have good results:
 [core]
 	editor = code --wait
 ```
-Aliases are things you can call in git to run as a shorthand for certain things (you can see from the list I have a very cool log)
-Core editor allows you to edit things in vscode rather than built in VIM (default). Very useful.
 
 ### How to set this stuff up.
 1. If you have vscode installed. Run `git config --global core.editor "code --wait"` -- this makes your default core ediator as vscode. So now for commits messages, rebasing options, etc., you use VScode isntead of vim.
@@ -113,3 +113,6 @@ What lg2 looks like:
 | |           Added an epsilon of 0.001 for alinging (#107) - Samuel Li
 | * 1ca7967 - Tue, 24 Mar 2026 21:42:52 -0700 (22 hours ago)
 ```
+## `git switchnum`
+I made a custom git command where you can run `git switchnum [branch number]` and it will grab the branch number for you when you switch so if you have long branch names you don't have to worry about typing them. Can be avoid if we have shorter branch names lol.
+Read more about it [here](https://docs.google.com/document/d/12kdzvz3JHujFGJ6i00l_DZkHvf_U4X4Pubodkcc7ni8/edit?usp=sharing). That's the note I wrote to myself in case if I want to do it again so it doens't look nice but it should get you to where you want.
