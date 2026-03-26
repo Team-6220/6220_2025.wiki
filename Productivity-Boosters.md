@@ -27,7 +27,7 @@ Here are some of the stuff that may be helpful to boost your productivity. Some 
 
 ctrl + ` — brings out the terminal
 
-`Ctrl + w`` - closes the current tab/file
+`Ctrl + w` - closes the current tab/file
 
 ## Git
 Some good git alias that have good results:
