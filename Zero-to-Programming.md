@@ -14,7 +14,7 @@ A **Programmer**, you want to be?  Then follow the steps below and you will go f
 2. Learn how VS Code is used by watching this video:
 [Overview of VS Code](https://www.youtube.com/watch?v=B-s71n0dHUk)
 3. Review WPILib VS Code documentation:
-[VS Code Overview](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/index.html)
+[WPILib VS Code Overview](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/index.html)
 4. Ask senior programmers for help with installing the robot software
 
 ***
